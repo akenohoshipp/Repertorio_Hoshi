@@ -1,0 +1,179 @@
+*, *:before, *:after{
+    font: 1em 'Inter';
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+
+#content{
+    min-width: 200px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.text-left{
+    text-align: left;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.text-right{
+    text-align: right;
+}
+
+.font-size-header{
+    font-size: 3em;
+}
+
+.font-extra-bold{
+    font-weight: 900;
+}
+
+.divider25{
+    float: none;
+    clear: both;
+    height: 25px;
+}
+
+.search-container {
+    display: flex; 
+    justify-content: center; 
+    width: 100%;
+    padding: 10px;
+}
+
+.search-input {
+    width: 75%;
+    max-width: 800px; 
+    padding: 10px;
+    font-size: 17px;
+    background-color: #ecebeb;
+    border: 1px solid #ff0000;
+    border-radius: 50px;
+    outline: none;
+}
+
+@media (max-width: 600px) {
+    .search-input {
+        width: 75%;
+        font-size: 17px;
+    }
+}
+
+.container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    width: 100%;
+    padding: 10px;
+}
+
+#musics{
+    padding: 7px;
+    background-color: #ecebeb;
+    border: 1px solid #ff0000;
+    border-radius: 20px;
+    list-style-position: inside;
+    padding-left: 0; 
+    text-align: center; 
+    width: 80%;
+    max-width: 600px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.596);
+}
+
+ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+
+@media (max-width: 600px) {
+    .music-item {
+        font-size: 21px; 
+    }
+}
+
+input[type="button"] {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 7px;
+    background-color: #db5555;
+    border: none;
+    border-radius: 50px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 30%;
+}
+
+@media (max-width: 600px) {
+    .button-input {
+        font-size: 17px;
+    }
+}
+
+input[type="button"]:hover {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    background-color: #db5555;
+}
+
+.title {
+    text-align: center;
+    font-size: 27px;
+    font-weight: bold;
+    margin-top: 10px;
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .title {
+        font-size: 27px;
+    }
+}
+
+li{
+    font-size: 110%;
+}
+
+.music-item {
+    position: relative; /* Necessário para que o ::before funcione */
+    padding: 5px;
+    font-size: 21px; 
+}
+
+.music-item.highlight::before {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100%;
+    background-color: #db555593;
+    left: 0;
+    top: 0;
+    transition: background-color 1s ease-in-out, opacity 1s ease-in-out;
+}
+
+.secreto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+    margin: 0;
+}
+
+.container_s{
+    list-style-position: inside;
+    padding-left: 0; 
+    text-align: center; 
+    width: 100%;
+    max-width: 600px;
+}
